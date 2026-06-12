@@ -1,1 +1,100 @@
+# 📚 Library Management System (LMS)
 
+A web-based Library Management System built with Node.js, Express.js, MongoDB, and EJS.
+
+---
+
+# Technologies Used
+
+- **Node.js** — Backend runtime
+- **Express.js** — Web framework
+- **MongoDB** — Database
+- **Mongoose** — MongoDB ODM
+- **EJS** — Template engine (views)
+- **Nodemon** — Development server
+
+---
+
+Features
+
+### Admin
+- Login / Logout
+- View all registered students
+- Delete students
+- Add / Edit / Delete books
+- View all issued books
+- View overdue books
+- View all fines
+- Admin dashboard with stats:
+  - Total Students
+  - Total Books
+  - Total Quantity
+  - Issued Books
+  - Returned Books
+  - Late Returns
+  - Total Fine Collected
+
+### Student
+- Register / Login / Logout
+- View all available books
+- Issue a book (max 3 at a time)
+- Return a book
+- View my issued books
+- View my fines
+
+---
+---
+
+## System Rules
+
+- Book issue duration = **14 days**
+- Fine = **₹5 per day** after return date
+- A student can issue **maximum 3 books** at a time
+- Book quantity decreases on issue
+- Book quantity increases on return
+
+---
+
+##  How to Run
+
+bash
+# Install dependencies
+npm install
+
+# Run the project
+npm run dev
+
+**MongoDB local connection used.
+Collections:
+users — students and admin
+books — library books
+issues — issued book records
+
+## 📁 Project StructureLMS/
+├── controller/
+│   └── library.controller.js
+├── models/
+│   ├── user.model.js
+│   ├── book.model.js
+│   └── issue.model.js
+├── routes/
+│   └── library.route.js
+├── views/
+│   ├── admin/
+│   │   ├── adminDashboard.ejs
+│   │   ├── all-users.ejs
+│   │   ├── all-fine.ejs
+│   │   ├── issued-books.ejs
+│   │   └── overdue-books.ejs
+│   ├── student/
+│   │   ├── userDashboard.ejs
+│   │   ├── show-all-book.ejs
+│   │   ├── issue-book.ejs
+│   │   ├── my-book.ejs
+│   │   └── my-fine.ejs
+│   └── partials/
+│       ├── header.ejs
+│       └── footer.ejs
+├── app.js
+├── index.js
+└── package.json
