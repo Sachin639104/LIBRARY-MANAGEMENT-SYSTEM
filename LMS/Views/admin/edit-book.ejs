@@ -1,0 +1,15 @@
+<%- include('../partials/header')%>
+<center>
+    <h1>EDIT BOOK</h1>
+    
+    <form action="/edit-book/<%= book._id %>" method="post">
+        <input type="text" name="title" placeholder="Book Title" value="<%= book.title %>"><br>
+        <input type="text" name="author" placeholder="Author Name" value="<%= book.author %>"><br>
+        <input type="text" name="category" placeholder="Enter the category" value="<%= book.category %>"><br>
+        <input type="number" name="quantity" placeholder="enter quantity" value="<%= book.quantity %>"><br>
+        <input type="submit" value="Update!"><br>
+    </form><br>
+    <a href="/all-book">CANCEL</a>
+
+</center>
+<%- include('../partials/footer')%>

@@ -1,0 +1,22 @@
+<%- include('../partials/header') %>
+
+<center>
+        <h1>issued book </h1>    
+            
+            <p>TITLE:<%=book.title%></p>
+            <p>AUTHOR:<%=book.author%></p>
+            <p>CATEGORY:<%=book.category%></p>
+            <p>Available:<%=book.quantity%></p>
+            
+            
+            <% if(book.quantity>0){ %>
+              <form action="/issue-book/<%= book._id%>/<%= student._id%>" method="post">
+                <button type="submit">Issued</button>
+              </form>
+              <% }else{ %>
+                <p style="color: red;">Book  Not Avaible!</p>
+           <% } %>
+    
+    <a href="/show-all-book">back</a>
+    </center>
+<%- include('../partials/footer') %>

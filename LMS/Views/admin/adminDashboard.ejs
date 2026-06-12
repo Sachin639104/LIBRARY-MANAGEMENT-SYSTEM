@@ -1,0 +1,69 @@
+<%- include('../partials/header') %>
+<center>
+
+<h1>Admin Dashboard</h1>
+
+<div class="admins">
+    <div class="admin blue">
+        <h3>Total Students</h3>
+        <h2><%= totalUsers %></h2>
+    </div>
+       <div class="admin green">
+        <h3>Total Books</h3>
+        <h2><%= totalBooks %></h2>
+    </div>
+       <div class="admin teal">
+        <h3>Total Quantity</h3>
+        <h2><%= totalQuantity %></h2>
+    </div>
+       <div class="admin orange">
+        <h3>Issued Books</h3>
+        <h2><%= issuedBooks %></h2>
+    </div>
+       <div class="admin purple">
+        <h3>Return Books</h3>
+        <h2><%= returnedBooks %></h2>
+    </div>
+       <div class="admin red">
+        <h3>Late Return</h3>
+        <h2><%= lateBooks %></h2>
+    </div>
+   <div class="admin gold">
+        <h3>Total Fine</h3>
+        <h2><%= totalFine %></h2>
+    </div>
+</div>
+
+<div class="cards">
+    <a href="/all-users" class="card">
+        <h2>👥</h2>
+        <p>All Users</p>
+    </a>
+
+    <a href="/add-book" class="card">
+        <h2>➕</h2> 
+        <p>Add Book</p>
+    </a>
+    <a href="/all-book" class="card">
+        <h2>📚</h2>
+        <p>All Books</p>
+    </a>
+    <a href="/issued-book" class="card">
+       <h2>📋</h2>
+        <p>Issued Books</p>
+    </a>
+    <a href="/overdue-book" class="card">
+        <h2>⚠️</h2>
+        <p>Return</p>
+    </a>
+    <a href="/all-fine" class="card">
+        <h2>💰</h2>
+        <p>Fines</p>
+    </a>
+</div>
+
+<a class="logout" href="/">Logout</a>
+
+</center>
+
+<%- include('../partials/footer') %>

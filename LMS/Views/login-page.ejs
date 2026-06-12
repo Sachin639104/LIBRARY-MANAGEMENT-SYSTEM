@@ -1,0 +1,26 @@
+<%- include('partials/header') %>
+
+<div class="box">
+    <h1>Login</h1>
+
+    <% if(locals.err){ %>
+        <p class="error"><%= locals.err %></p>
+    <% } %>
+
+    <form action="/login-page" method="post">
+        <input type="email" 
+        name="email" placeholder="Email"/>
+
+        <input type="password" 
+        name="password" placeholder="Password"/>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p style="text-align:center">
+        New here? 
+        <a href="/">Register</a>
+    </p>
+</div>
+
+<%- include('partials/footer') %>
